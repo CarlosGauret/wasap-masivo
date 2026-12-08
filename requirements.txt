@@ -1,0 +1,5 @@
+customtkinter>=5.2
+selenium>=4.20
+openpyxl>=3.1
+pillow>=10.0
+pyinstaller>=6.10

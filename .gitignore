@@ -1,0 +1,16 @@
+# Entorno virtual y caché de Python
+.venv/
+__pycache__/
+*.pyc
+
+# Salidas de PyInstaller (el .exe se sube aparte, como Release)
+build/
+dist/
+
+# Datos locales / sesiones (no subir contactos ni sesiones de WhatsApp)
+*.xlsx
+*.csv
+*.db
+*.sqlite
+*.log
+.env
